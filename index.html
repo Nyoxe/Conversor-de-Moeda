@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor de Moedas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Container principal do conteúdo -->
+  <div class="container">
+    <h1>Conversor de Moedas</h1>
+
+    <!-- Campo de valor em Reais -->
+    <label for="valor">Digite o valor em R$:</label>
+    <input type="number" id="valor" placeholder="Ex: 100" />
+
+    <!-- Selecionar moeda de destino -->
+    <label for="moeda">Converter para:</label>
+    <select id="moeda">
+      <option value="USD">Dólar (USD)</option>
+      <option value="EUR">Euro (EUR)</option>
+      <option value="BTC">Bitcoin (BTC)</option>
+    </select>
+
+    <!-- Botão para realizar a conversão -->
+    <button id="converter">Converter</button>
+
+    <!-- Onde o resultado será mostrado -->
+    <div id="resultado"></div>
+  </div>
+
+  <!-- Conecta o JavaScript no final do body -->
+  <script src="script.js"></script>
+</body>
+</html>
